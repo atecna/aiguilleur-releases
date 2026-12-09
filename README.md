@@ -4,7 +4,7 @@ Aiguilleur surveille vos messages Slack, vos mails Outlook, vos conversations Te
 
 Ce dépôt ne contient que les fichiers d'installation.
 
-**[Télécharger la dernière version](https://github.com/atecna/aiguilleur-releases/releases/latest)**
+**Télécharger la dernière version : [pour Mac](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-mac.dmg) · [pour Windows](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-windows-setup.exe)**
 
 ## Sommaire
 
@@ -25,7 +25,7 @@ Aucun droit d'administrateur n'est nécessaire, et vous n'aurez rien à taper.
 
 ## Installer sur Mac
 
-1. Sur la [page de la dernière version](https://github.com/atecna/aiguilleur-releases/releases/latest), en bas, dans **Assets**, cliquez sur le fichier qui se termine par **`.dmg`**.
+1. **[Téléchargez Aiguilleur pour Mac](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-mac.dmg)**.
 2. Ouvrez le fichier téléchargé. Dans la fenêtre qui s'affiche, faites glisser **Aiguilleur** sur le dossier **Applications**.
 3. Ouvrez **Aiguilleur** depuis le dossier Applications (ou le Launchpad).
 
@@ -45,7 +45,7 @@ xattr -dr com.apple.quarantine /Applications/Aiguilleur.app
 
 ## Installer sur Windows
 
-1. Sur la [page de la dernière version](https://github.com/atecna/aiguilleur-releases/releases/latest), en bas, dans **Assets**, cliquez sur le fichier qui se termine par **`-setup.exe`**.
+1. **[Téléchargez Aiguilleur pour Windows](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-windows-setup.exe)**.
 2. Ouvrez le fichier téléchargé.
 3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**. Aiguilleur n'est pas encore signé, d'où cet avertissement.
 4. Suivez l'installation. Aiguilleur s'installe pour votre seule session et se lance à la fin.
