@@ -6,6 +6,15 @@ Ce dépôt ne contient que les fichiers d'installation.
 
 **[Télécharger la dernière version](https://github.com/atecna/aiguilleur-releases/releases/latest)**
 
+## Sommaire
+
+- [Installer sur Mac](#installer-sur-mac)
+- [Installer sur Windows](#installer-sur-windows)
+- [La première ouverture](#la-première-ouverture)
+- [Mises à jour](#mises-à-jour)
+- [Désinstaller](#désinstaller)
+- [Un problème ?](#un-problème-)
+
 ## Avant de commencer
 
 - Un Mac (puce Apple ou Intel) ou un PC sous Windows 10 ou 11.
