@@ -45,10 +45,50 @@ xattr -dr com.apple.quarantine /Applications/Aiguilleur.app
 
 ## Installer sur Windows
 
-1. **[Téléchargez Aiguilleur pour Windows](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-windows-setup.exe)**.
-2. Ouvrez le fichier téléchargé.
-3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**. Aiguilleur n'est pas encore signé, d'où cet avertissement.
-4. Suivez l'installation. Aiguilleur s'installe pour votre seule session et se lance à la fin.
+Aiguilleur n'est pas encore signé : Edge, puis Windows, vous demandent donc de confirmer que vous lui faites confiance. Voici chaque écran, dans l'ordre.
+
+1. **[Téléchargez Aiguilleur pour Windows](https://github.com/atecna/aiguilleur-releases/releases/latest/download/Aiguilleur-windows-setup.exe)**. Edge prévient que le fichier « n'est pas fréquemment téléchargé ».
+
+   ![Avertissement d'Edge sur le téléchargement](docs/installation-windows/1-avertissement-edge.png)
+
+2. Passez la souris sur la ligne du téléchargement, cliquez sur **…** puis sur **Conserver**.
+
+   ![Menu « … » du téléchargement, option Conserver](docs/installation-windows/2-conserver.png)
+
+3. Edge vous demande de vérifier que vous faites confiance au fichier. Cliquez sur la petite flèche à droite de **Supprimer**, puis sur **Conserver quand même**.
+
+   ![Edge demande de vérifier le fichier](docs/installation-windows/3-smartscreen-edge.png)
+
+   ![Option Conserver quand même](docs/installation-windows/4-conserver-quand-meme.png)
+
+4. Ouvrez le fichier téléchargé. Windows affiche « Windows a protégé votre ordinateur » : cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+   ![Windows a protégé votre ordinateur](docs/installation-windows/5-smartscreen-windows.png)
+
+   ![Bouton Exécuter quand même](docs/installation-windows/6-executer-quand-meme.png)
+
+5. Suivez l'installation : **Next**, **Next** (le dossier proposé convient), puis **Finish**. Aiguilleur s'installe pour votre seule session, sans droit d'administrateur.
+
+   ![Accueil de l'installation](docs/installation-windows/7-installeur-accueil.png)
+
+   ![Dossier d'installation](docs/installation-windows/8-installeur-dossier.png)
+
+   ![Fin de l'installation](docs/installation-windows/9-installeur-fin.png)
+
+6. Aiguilleur se lance. Cliquez sur **Commencer** et laissez-vous guider (voir [La première ouverture](#la-première-ouverture)).
+
+   ![Premier lancement d'Aiguilleur](docs/installation-windows/10-premier-lancement.png)
+
+### Si Windows refuse d'ouvrir le fichier
+
+Si Windows répond « Windows ne parvient pas à accéder au périphérique, au chemin d'accès ou au fichier spécifié » :
+
+1. Dans le dossier **Téléchargements**, faites un clic droit sur `Aiguilleur-windows-setup.exe`, puis **Propriétés**. En bas de l'onglet **Général**, cochez **Débloquer**, cliquez sur **OK**, puis relancez le fichier.
+
+   ![Case Débloquer dans les propriétés du fichier](docs/installation-windows/debloquer.png)
+
+2. Si ça ne suffit pas, ouvrez **Sécurité Windows**, puis **Protection contre les virus et menaces** et **Historique de protection**. Si le fichier y apparaît en quarantaine, restaurez-le ou autorisez-le.
+3. Si rien ne passe, c'est la configuration de votre poste qui bloque les logiciels non signés : demandez au support informatique de l'autoriser.
 
 ## La première ouverture
 
